@@ -1,0 +1,43 @@
+
+apiVersion: v1
+kind: ConfigMap
+
+metadata:
+  name: webapp-html
+
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <title>Kubernetes Web Application</title>
+      <style>
+        body {
+          font-family: Arial;
+          text-align: center;
+          background: #f1f5f9;
+          padding: 70px 20px;
+        }
+        .container {
+          background: white;
+          padding: 40px;
+          border-radius: 12px;
+          max-width: 600px;
+          margin: auto;
+        }
+        h1 { color: #2563eb; }
+        .status { color: green; font-weight: bold; }
+      </style>
+    </head>
+    <body>
+      <div class="container">
+        <h1>Kubernetes Web Application</h1>
+        <p>Welcome to my Kubernetes project!</p>
+        <h3>Deployment Status</h3>
+        <p class="status">Application is running successfully!</p>
+        <p>Platform: AWS Ubuntu</p>
+        <p>Orchestration: Kubernetes</p>
+        <p>Container: Nginx</p>
+      </div>
+    </body>
+    </html>
